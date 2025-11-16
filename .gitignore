@@ -1,0 +1,18 @@
+# Binários
+main
+*.exe
+*.out
+a.out
+
+# Objetos e compilação
+*.o
+*.obj
+
+# Editor/temp
+*~
+.DS_Store
+*.swp
+
+# Arquivos do sistema
+.vscode/
+.idea/
